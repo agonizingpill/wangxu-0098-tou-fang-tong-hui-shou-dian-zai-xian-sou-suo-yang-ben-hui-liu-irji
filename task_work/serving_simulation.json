@@ -1,0 +1,470 @@
+{
+  "simulation": [
+    {
+      "slot": "Mon 08:30 早班开场",
+      "event_at": "2026-12-14T08:30:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 5,
+      "primary_chain": [
+        {
+          "point_code": "RIVER",
+          "name": "河埠分类角",
+          "revision_id": 1,
+          "distance": 0,
+          "intake_score": 81,
+          "rank": 1
+        },
+        {
+          "point_code": "RING",
+          "name": "环桥代收站",
+          "revision_id": 3,
+          "distance": 9,
+          "intake_score": 73,
+          "rank": 2
+        }
+      ],
+      "fallback_checklist": [
+        {
+          "point_code": "RING",
+          "name": "环桥代收站",
+          "revision_id": 3,
+          "distance": 9,
+          "intake_score": 73,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slot": "Mon 08:30 早班开场",
+      "event_at": "2026-12-14T08:30:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 1,
+      "primary_chain": [
+        {
+          "point_code": "RIVER",
+          "name": "河埠分类角",
+          "revision_id": 1,
+          "distance": 0,
+          "intake_score": 81,
+          "rank": 1
+        }
+      ],
+      "fallback_checklist": [
+        {
+          "point_code": "RING",
+          "name": "环桥代收站",
+          "revision_id": 3,
+          "distance": 9,
+          "intake_score": 73,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slot": "Mon 10:00 上午高峰",
+      "event_at": "2026-12-14T10:00:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 5,
+      "primary_chain": [
+        {
+          "point_code": "RIVER",
+          "name": "河埠分类角",
+          "revision_id": 1,
+          "distance": 0,
+          "intake_score": 81,
+          "rank": 1
+        },
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 2
+        },
+        {
+          "point_code": "RING",
+          "name": "环桥代收站",
+          "revision_id": 3,
+          "distance": 9,
+          "intake_score": 73,
+          "rank": 3
+        }
+      ],
+      "fallback_checklist": [
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 1
+        },
+        {
+          "point_code": "RING",
+          "name": "环桥代收站",
+          "revision_id": 3,
+          "distance": 9,
+          "intake_score": 73,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "slot": "Mon 10:00 上午高峰",
+      "event_at": "2026-12-14T10:00:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 1,
+      "primary_chain": [
+        {
+          "point_code": "RIVER",
+          "name": "河埠分类角",
+          "revision_id": 1,
+          "distance": 0,
+          "intake_score": 81,
+          "rank": 1
+        }
+      ],
+      "fallback_checklist": [
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slot": "Mon 12:30 午间",
+      "event_at": "2026-12-14T12:30:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 5,
+      "primary_chain": [
+        {
+          "point_code": "RIVER",
+          "name": "河埠分类角",
+          "revision_id": 1,
+          "distance": 0,
+          "intake_score": 81,
+          "rank": 1
+        },
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 2
+        },
+        {
+          "point_code": "RING",
+          "name": "环桥代收站",
+          "revision_id": 3,
+          "distance": 9,
+          "intake_score": 73,
+          "rank": 3
+        }
+      ],
+      "fallback_checklist": [
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 1
+        },
+        {
+          "point_code": "RING",
+          "name": "环桥代收站",
+          "revision_id": 3,
+          "distance": 9,
+          "intake_score": 73,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "slot": "Mon 12:30 午间",
+      "event_at": "2026-12-14T12:30:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 1,
+      "primary_chain": [
+        {
+          "point_code": "RIVER",
+          "name": "河埠分类角",
+          "revision_id": 1,
+          "distance": 0,
+          "intake_score": 81,
+          "rank": 1
+        }
+      ],
+      "fallback_checklist": [
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slot": "Mon 16:30 环桥已闭",
+      "event_at": "2026-12-14T16:30:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 5,
+      "primary_chain": [
+        {
+          "point_code": "RIVER",
+          "name": "河埠分类角",
+          "revision_id": 1,
+          "distance": 0,
+          "intake_score": 81,
+          "rank": 1
+        },
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 2
+        }
+      ],
+      "fallback_checklist": [
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slot": "Mon 16:30 环桥已闭",
+      "event_at": "2026-12-14T16:30:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 1,
+      "primary_chain": [
+        {
+          "point_code": "RIVER",
+          "name": "河埠分类角",
+          "revision_id": 1,
+          "distance": 0,
+          "intake_score": 81,
+          "rank": 1
+        }
+      ],
+      "fallback_checklist": [
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slot": "Mon 18:30 河埠已闭",
+      "event_at": "2026-12-14T18:30:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 5,
+      "primary_chain": [
+        {
+          "point_code": "NIGHT",
+          "name": "夜值互助点",
+          "revision_id": 5,
+          "distance": 2,
+          "intake_score": 90,
+          "rank": 1
+        },
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 2
+        }
+      ],
+      "fallback_checklist": [
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slot": "Mon 18:30 河埠已闭",
+      "event_at": "2026-12-14T18:30:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 1,
+      "primary_chain": [
+        {
+          "point_code": "NIGHT",
+          "name": "夜值互助点",
+          "revision_id": 5,
+          "distance": 2,
+          "intake_score": 90,
+          "rank": 1
+        }
+      ],
+      "fallback_checklist": [
+        {
+          "point_code": "CANAL",
+          "name": "运河再生亭",
+          "revision_id": 2,
+          "distance": 4,
+          "intake_score": 64,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "slot": "Mon 20:00 晚班",
+      "event_at": "2026-12-14T20:00:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 5,
+      "primary_chain": [
+        {
+          "point_code": "NIGHT",
+          "name": "夜值互助点",
+          "revision_id": 5,
+          "distance": 2,
+          "intake_score": 90,
+          "rank": 1
+        }
+      ],
+      "fallback_checklist": []
+    },
+    {
+      "slot": "Mon 20:00 晚班",
+      "event_at": "2026-12-14T20:00:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 1,
+      "primary_chain": [
+        {
+          "point_code": "NIGHT",
+          "name": "夜值互助点",
+          "revision_id": 5,
+          "distance": 2,
+          "intake_score": 90,
+          "rank": 1
+        }
+      ],
+      "fallback_checklist": []
+    },
+    {
+      "slot": "Sun 23:30 夜值将闭",
+      "event_at": "2026-12-20T23:30:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 5,
+      "primary_chain": [],
+      "fallback_checklist": []
+    },
+    {
+      "slot": "Sun 23:30 夜值将闭",
+      "event_at": "2026-12-20T23:30:00+08:00",
+      "grid": [
+        10,
+        10
+      ],
+      "max_results": 1,
+      "primary_chain": [],
+      "fallback_checklist": []
+    },
+    {
+      "slot": "Mon 20:00 网格(11,11)夜值门口",
+      "event_at": "2026-12-14T20:00:00+08:00",
+      "grid": [
+        11,
+        11
+      ],
+      "max_results": 5,
+      "primary_chain": [
+        {
+          "point_code": "NIGHT",
+          "name": "夜值互助点",
+          "revision_id": 5,
+          "distance": 0,
+          "intake_score": 90,
+          "rank": 1
+        }
+      ],
+      "fallback_checklist": []
+    },
+    {
+      "slot": "Mon 20:00 网格(11,11)夜值门口",
+      "event_at": "2026-12-14T20:00:00+08:00",
+      "grid": [
+        11,
+        11
+      ],
+      "max_results": 1,
+      "primary_chain": [
+        {
+          "point_code": "NIGHT",
+          "name": "夜值互助点",
+          "revision_id": 5,
+          "distance": 0,
+          "intake_score": 90,
+          "rank": 1
+        }
+      ],
+      "fallback_checklist": []
+    }
+  ],
+  "depot_leak_count": 0,
+  "depot_leak_samples": []
+}
